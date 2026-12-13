@@ -205,3 +205,10 @@ flowchart TD
 
 > [!CAUTION]
 > **Aviation Safety Disclaimer:** AeroGuard AI provides ML predictions and GenAI-generated maintenance checklists for **decision support and demonstration purposes only**. It does not issue flight clearance; certified aircraft maintenance engineers must perform physical inspections and make all airworthiness decisions.
+
+---
+
+## 👥 Team Members
+
+- **Aditya**
+- **Shivakant Shukla**
